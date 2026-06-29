@@ -1,4 +1,4 @@
-
+no-ban re:rangers x Script offers the most advanced re:rangers x Script, with god mode and silent aim. Perfect for dominating any match.
 
 
 
